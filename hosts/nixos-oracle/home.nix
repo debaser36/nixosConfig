@@ -20,7 +20,7 @@ in
     git = {
       enable = true;
       settings.user.name = "debaser36";
-      settings.user.email = "n.burkholder@tu-berlin.de";
+      settings.user.email = "nico.burkholder@web.de";
     };
     home-manager.enable = true;
   };

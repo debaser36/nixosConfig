@@ -7,7 +7,7 @@
     stateVersion = "25.05";
   };
 
-  programs.git.settings.user.email = "n.burkholder@tu-berlin.de";
+  programs.git.settings.user.email = "nico.burkholder@web.de";
 
   my.sway.monitors = import ../hardware/monitors.nix;
   wayland.windowManager.sway = {
