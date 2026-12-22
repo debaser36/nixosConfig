@@ -2,7 +2,7 @@
 { pkgs, ... }:
 with pkgs;
 [
-	vlc
+  vlc
   claude-code
   glib
 
